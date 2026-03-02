@@ -1,0 +1,98 @@
+import { Product, Promotion } from "@/types";
+
+export const featuredProducts: Product[] = [
+  {
+    id: 1,
+    name: "Cashmere Blend Overcoat",
+    price: 289,
+    originalPrice: 389,
+    image: "https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?w=400&h=500&fit=crop",
+    badge: "Sale",
+    rating: 4.8,
+  },
+  {
+    id: 2,
+    name: "Silk Evening Dress",
+    price: 195,
+    image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop",
+    badge: "New",
+    rating: 4.9,
+  },
+  {
+    id: 3,
+    name: "Italian Leather Handbag",
+    price: 245,
+    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=500&fit=crop",
+    rating: 4.7,
+  },
+  {
+    id: 4,
+    name: "Merino Wool Scarf",
+    price: 65,
+    image: "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=400&h=500&fit=crop",
+    badge: "New",
+    rating: 4.6,
+  },
+  {
+    id: 5,
+    name: "Tailored Linen Blazer",
+    price: 175,
+    originalPrice: 220,
+    image: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop",
+    badge: "Sale",
+    rating: 4.5,
+  },
+  {
+    id: 6,
+    name: "Suede Ankle Boots",
+    price: 210,
+    image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop",
+    rating: 4.8,
+  },
+  {
+    id: 7,
+    name: "Pearl Drop Earrings",
+    price: 89,
+    image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=500&fit=crop",
+    rating: 4.9,
+  },
+  {
+    id: 8,
+    name: "Classic Aviator Sunglasses",
+    price: 135,
+    originalPrice: 165,
+    image: "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=500&fit=crop",
+    badge: "Sale",
+    rating: 4.4,
+  },
+];
+
+export const promotions: Promotion[] = [
+  {
+    id: 1,
+    title: "Winter Collection",
+    subtitle: "Up to 40% off on selected outerwear and knitwear",
+    ctaText: "Shop Now",
+    ctaLink: "/collections/winter",
+    image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&h=500&fit=crop",
+    bgColor: "#292524",
+  },
+  {
+    id: 2,
+    title: "New Arrivals",
+    subtitle: "Discover the latest in contemporary elegance",
+    ctaText: "Explore",
+    ctaLink: "/collections/new",
+    image: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=500&fit=crop",
+    bgColor: "#1C1917",
+  },
+  {
+    id: 3,
+    title: "Accessories Edit",
+    subtitle: "Complete your look with curated accessories",
+    ctaText: "View Collection",
+    ctaLink: "/collections/accessories",
+    image: "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=800&h=500&fit=crop",
+    bgColor: "#44403C",
+  },
+];
